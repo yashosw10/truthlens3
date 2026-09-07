@@ -4,13 +4,13 @@ import { type FormEvent, useEffect, useRef, useState } from "react";
 import ImageUpload from "../components/upload/ImageUpload";
 
 export default function Home() {
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitHoRhaH, setsubmitHoRhaH] = useState(false);
   const [statusMsg, setStatusMsg] = useState("");
 
   // --- Image dropzone state ---
 
   // --- Contact form ---
-  async function handleFormSubmit(e: FormEvent<HTMLFormElement>) {
+  async function formSubmitSambhalo(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
 
     const sheetsEndpoint = process.env.NEXT_PUBLIC_GOOGLE_SHEETS_URL;
@@ -25,7 +25,7 @@ export default function Home() {
       return;
     }
 
-    setIsSubmitting(true);
+    setsubmitHoRhaH(true);
     setStatusMsg("");
 
     const formElement = e.currentTarget;
@@ -49,11 +49,12 @@ export default function Home() {
       console.error("Something went wrong:", err);
       setStatusMsg("Couldn't send the message. Try again in a sec?");
     } finally {
-      setIsSubmitting(false);
+      setsubmitHoRhaH(false);
     }
   }
 
   return (
+    // ABHI BHI AI GENERATED AA RHA H LODA
     <main className="flex-1 p-4">
       {/* Hero section */}
       <div className="container mx-auto mb-8 flex flex-col md:flex-row md:h-[calc(100vh-6.5rem)] gap-6">
@@ -66,7 +67,7 @@ export default function Home() {
           </p>
         </div>
 
-        {/* Dropzone overlaid on blurred cat background */}
+        {/* Image upload section */}
         <ImageUpload />
         
       </div>
@@ -75,6 +76,7 @@ export default function Home() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white">
           About TruthLens
         </h2>
+        {/* Ye paragraph AI flag ho sakta h */}
         <p className="text-md text-gray-300 mt-4 text-justify">
           <b>TruthLens</b> is an advanced digital image forensics platform
           designed to combat the proliferation of photorealistic, AI-generated
@@ -102,7 +104,8 @@ export default function Home() {
         <h2 className="text-2xl sm:text-3xl font-bold text-white mt-8">
           Contact Us
         </h2>
-        <form onSubmit={handleFormSubmit}>
+        {/* Isme function naam or variable naam se AI flag ho rha h for fucks sake */}
+        <form onSubmit={formSubmitSambhalo}>
           <div className="flex w-full max-w-3xl border border-gray-400 rounded-3xl bg-gray-800 p-5 flex-col space-y-4 mt-4">
             <input
               type="text"
@@ -126,10 +129,10 @@ export default function Home() {
             />
             <button
               type="submit"
-              disabled={isSubmitting}
+              disabled={submitHoRhaH}
               className="px-4 py-2 bg-blue-500 text-white rounded-xl hover:bg-blue-700 hover:cursor-pointer transition-colors duration-300 disabled:opacity-60"
             >
-              {isSubmitting ? "Sending..." : "Send Message"}
+              {submitHoRhaH ? "Sending..." : "Send Message"}
             </button>
             {statusMsg && (
               <p aria-live="polite" className="text-sm text-gray-300">
