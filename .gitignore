@@ -1,0 +1,111 @@
+# =============================================================================
+# NODE / NEXT.JS (frontend/)
+# =============================================================================
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# package.lock.json (typo duplicate — keep package-lock.json)
+frontend/package.lock.json
+
+# =============================================================================
+# PYTHON (backend/ + ml/)
+# =============================================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# =============================================================================
+# ML / DATA SCIENCE
+# =============================================================================
+# Large model weights & datasets (use Git LFS if needed)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.parquet
+*.csv
+*.tsv
+*.arrow
+
+# MLflow / experiment tracking
+mlruns/
+mlartifacts/
+wandb/
+runs/
+
+# Data directories (add exceptions explicitly if needed)
+ml/data/raw/
+ml/data/processed/
+datasets/
+
+# =============================================================================
+# ENVIRONMENT & SECRETS
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+
+# =============================================================================
+# DOCKER
+# =============================================================================
+docker-compose.override.yml
+
+# =============================================================================
+# EDITORS & OS
+# =============================================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# LOGS & TEMP
+# =============================================================================
+logs/
+*.log
+tmp/
+temp/
+.cache/
