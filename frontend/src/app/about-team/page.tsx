@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
@@ -45,7 +45,7 @@ const teamMembers = [
   },
 ];
 
-const containerVariants = {
+const containerVariants: Variants = {
   hidden: {},
   visible: {
     transition: {
@@ -54,7 +54,7 @@ const containerVariants = {
   },
 };
 
-const cardVariants = {
+const cardVariants: Variants = {
   hidden: { opacity: 0, y: 60, scale: 0.94 },
   visible: {
     opacity: 1,
@@ -64,12 +64,12 @@ const cardVariants = {
   },
 };
 
-const titleVariants = {
+const titleVariants: Variants = {
   hidden: { opacity: 0, y: -30 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: "easeOut" } },
 };
 
-const subtitleVariants = {
+const subtitleVariants: Variants = {
   hidden: { opacity: 0, y: -15 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.7, delay: 0.15, ease: "easeOut" } },
 };
