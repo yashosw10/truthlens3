@@ -1,0 +1,42 @@
+model:
+  name: multidomain
+  backbone: efficientnet_b0
+  pretrained: true
+  num_classes: 1
+  branches:
+    spatial: true
+    frequency: true
+    residual: true
+  fusion:
+    type: concat  # or 'attention'
+    hidden_dim: 512
+    dropout: 0.3
+
+preprocessing:
+  gaussian_sigma: 3.0
+  image_size: 224
+
+training:
+  head_lr: 1.0e-4
+  backbone_lr: 1.0e-5
+  batch_size: 32
+  epochs: 10
+  optimizer: adam
+  weight_decay: 1.0e-5
+  scheduler: cosine
+  early_stopping_patience: 5
+
+data:
+  image_size: 224
+  num_workers: 4
+  pin_memory: true
+  split_ratios:
+    discovery: [0.70, 0.15, 0.15]
+    production: [0.80, 0.10, 0.10]
+  cv_folds: 10
+  normalize:
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+
+seed: 42
+device: cpu

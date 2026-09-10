@@ -1,0 +1,34 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datasets and Cache
+datasets/raw/
+datasets/processed/
+datasets/hf_cache/
+
+# ML Models and Logs
+models/baseline/*.pt
+models/baseline/*.pth
+models/baseline/*.log
+models/multidomain/*.pt
+models/multidomain/*.pth
+models/multidomain/*.log
+*.log
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary Scripts
+resume_training.py
+sanity_test.py
+temp_upload.jpg

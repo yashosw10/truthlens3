@@ -1,0 +1,22 @@
+experiment:
+  name: "experiment_template"
+  description: "Ablation study template"
+  base_config: multidomain.yaml
+
+model:
+  branches:
+    spatial: true
+    frequency: true
+    residual: true
+  fusion:
+    type: concat
+
+output:
+  save_dir: "experiments/"
+  save_metrics: true
+  save_predictions: true
+  save_model: true
+
+logging:
+  log_interval: 10
+  save_interval: 5
