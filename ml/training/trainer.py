@@ -4,6 +4,7 @@ from typing import Dict, Any, Tuple
 
 import torch
 import torch.nn as nn
+from torch.cuda.amp import GradScaler, autocast
 from torch.optim import Optimizer
 from torch.utils.data import DataLoader
 from tqdm import tqdm
@@ -31,6 +32,8 @@ class Trainer:
         self.criterion = criterion
         self.scheduler = scheduler
         self.device = device
+        self.scaler = GradScaler()
+        self.grad_acc_steps = 2
         self.logger = logger
         self.checkpoint_dir = Path(checkpoint_dir)
         self.early_stopping_patience = early_stopping_patience

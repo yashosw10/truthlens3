@@ -1,0 +1,21 @@
+{
+    "generator_distribution": {
+        "train": {
+            "SD15": 2500
+        },
+        "test": {
+            "Midjourney": 2500
+        }
+    },
+    "real_distribution": {
+        "train": 12237,
+        "test": 5263
+    },
+    "verification": {
+        "generator_overlap_count": 0,
+        "generator_overlap_names": [],
+        "file_duplicate_overlap_count": 0,
+        "is_zero_generator_bleed": true,
+        "is_zero_file_bleed": true
+    }
+}

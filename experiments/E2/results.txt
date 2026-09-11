@@ -1,0 +1,11 @@
+EXPERIMENT 2 (E2) RESULTS
+=========================
+Best Validation AUC: 0.9824
+Epoch of Best AUC: 10
+Validation Loss: 0.0226
+Accuracy: 0.9301
+Precision: 0.9316
+Recall: 0.9284
+F1 Score: 0.9300
+ROC-AUC: 0.9824
+PR-AUC: 0.9842

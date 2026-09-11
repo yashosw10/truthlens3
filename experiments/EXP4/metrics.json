@@ -1,0 +1,24 @@
+{
+    "accuracy": 0.7357980162308386,
+    "precision": 0.7559863169897377,
+    "recall": 0.2652,
+    "f1_score": 0.3926562037311223,
+    "auc_roc": 0.7853394641839254,
+    "auc_pr": 0.6437795130209673,
+    "specificity": 0.9593387801634049,
+    "balanced_accuracy": 0.6122693900817024,
+    "test_loss": 0.16851393899535622,
+    "best_internal_val_auc": 0.9720489977728285,
+    "epoch_of_best_auc": 10,
+    "training_duration_seconds": 1968.30943441391,
+    "test_class_distribution": {
+        "Real": 5263,
+        "AI_Generated": 2500
+    },
+    "confusion_matrix_flat": {
+        "TN": 5049,
+        "FP": 214,
+        "FN": 1837,
+        "TP": 663
+    }
+}

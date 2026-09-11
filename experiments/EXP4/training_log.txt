@@ -1,0 +1,38 @@
+2026-09-11 19:19:57,659 - INFO - Epoch 1/10
+2026-09-11 19:19:57,659 - INFO - Train - Loss: 0.0432, Acc: 0.8581
+2026-09-11 19:19:57,659 - INFO - Val   - Loss: 0.0407, Acc: 0.8801, AUC: 0.8869
+2026-09-11 19:19:57,659 - INFO - New best AUC: 0.8869. Saving checkpoint.
+2026-09-11 19:23:12,188 - INFO - Epoch 2/10
+2026-09-11 19:23:12,188 - INFO - Train - Loss: 0.0305, Acc: 0.9080
+2026-09-11 19:23:12,188 - INFO - Val   - Loss: 0.0333, Acc: 0.9041, AUC: 0.9299
+2026-09-11 19:23:12,188 - INFO - New best AUC: 0.9299. Saving checkpoint.
+2026-09-11 19:26:26,159 - INFO - Epoch 3/10
+2026-09-11 19:26:26,160 - INFO - Train - Loss: 0.0243, Acc: 0.9293
+2026-09-11 19:26:26,160 - INFO - Val   - Loss: 0.0324, Acc: 0.9000, AUC: 0.9476
+2026-09-11 19:26:26,161 - INFO - New best AUC: 0.9476. Saving checkpoint.
+2026-09-11 19:29:41,858 - INFO - Epoch 4/10
+2026-09-11 19:29:41,859 - INFO - Train - Loss: 0.0214, Acc: 0.9356
+2026-09-11 19:29:41,859 - INFO - Val   - Loss: 0.0292, Acc: 0.9159, AUC: 0.9525
+2026-09-11 19:29:41,859 - INFO - New best AUC: 0.9525. Saving checkpoint.
+2026-09-11 19:32:59,523 - INFO - Epoch 5/10
+2026-09-11 19:32:59,523 - INFO - Train - Loss: 0.0180, Acc: 0.9488
+2026-09-11 19:32:59,523 - INFO - Val   - Loss: 0.0269, Acc: 0.9163, AUC: 0.9589
+2026-09-11 19:32:59,524 - INFO - New best AUC: 0.9589. Saving checkpoint.
+2026-09-11 19:36:18,087 - INFO - Epoch 6/10
+2026-09-11 19:36:18,088 - INFO - Train - Loss: 0.0166, Acc: 0.9520
+2026-09-11 19:36:18,088 - INFO - Val   - Loss: 0.0247, Acc: 0.9294, AUC: 0.9650
+2026-09-11 19:36:18,088 - INFO - New best AUC: 0.9650. Saving checkpoint.
+2026-09-11 19:39:36,958 - INFO - Epoch 7/10
+2026-09-11 19:39:36,958 - INFO - Train - Loss: 0.0154, Acc: 0.9585
+2026-09-11 19:39:36,958 - INFO - Val   - Loss: 0.0232, Acc: 0.9353, AUC: 0.9683
+2026-09-11 19:39:36,958 - INFO - New best AUC: 0.9683. Saving checkpoint.
+2026-09-11 19:42:57,816 - INFO - Epoch 8/10
+2026-09-11 19:42:57,816 - INFO - Train - Loss: 0.0146, Acc: 0.9601
+2026-09-11 19:42:57,816 - INFO - Val   - Loss: 0.0277, Acc: 0.9154, AUC: 0.9674
+2026-09-11 19:46:20,209 - INFO - Epoch 9/10
+2026-09-11 19:46:20,210 - INFO - Train - Loss: 0.0129, Acc: 0.9636
+2026-09-11 19:46:20,210 - INFO - Val   - Loss: 0.0251, Acc: 0.9272, AUC: 0.9662
+2026-09-11 19:49:41,661 - INFO - Epoch 10/10
+2026-09-11 19:49:41,661 - INFO - Train - Loss: 0.0118, Acc: 0.9689
+2026-09-11 19:49:41,661 - INFO - Val   - Loss: 0.0224, Acc: 0.9362, AUC: 0.9720
+2026-09-11 19:49:41,661 - INFO - New best AUC: 0.9720. Saving checkpoint.

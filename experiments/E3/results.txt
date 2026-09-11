@@ -1,0 +1,11 @@
+EXPERIMENT 3 (E3) RESULTS
+=========================
+Best Validation AUC: 0.9795
+Epoch of Best AUC: 10
+Validation Loss: 0.0249
+Accuracy: 0.9263
+Precision: 0.9284
+Recall: 0.9238
+F1 Score: 0.9261
+ROC-AUC: 0.9795
+PR-AUC: 0.9814
