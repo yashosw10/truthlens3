@@ -14,15 +14,15 @@ class GradCAM:
         
         if self.target_layer is None:
             # Auto-detect the last conv layer of the spatial branch's EfficientNet backbone
-            backbone = getattr(model, 'spatial_branch', None)
-            if backbone is None:
-                raise ValueError("Model does not have a spatial_branch")
+            if hasattr(model, 'branches') and 'spatial' in model.branches:
+                spatial_branch = model.branches['spatial']
+            else:
+                raise ValueError("Model does not have a spatial branch")
             
-            backbone_features = getattr(backbone, 'backbone', None)
-            if backbone_features is None:
-                raise ValueError("spatial_branch does not have a backbone")
-                
-            self.target_layer = backbone_features[-1]
+            if hasattr(spatial_branch, 'features'):
+                self.target_layer = spatial_branch.features[-1]
+            else:
+                raise ValueError("spatial branch does not have 'features'")
             
         self.activations = None
         self.gradients = None
@@ -36,56 +36,49 @@ class GradCAM:
     def _backward_hook(self, module, grad_input, grad_output):
         self.gradients = grad_output[0].detach()
         
-    def generate(self, input_tensor: torch.Tensor) -> np.ndarray:
+    def generate(self, spatial_tensor: torch.Tensor, frequency_tensor: torch.Tensor = None, residual_tensor: torch.Tensor = None) -> np.ndarray:
         """
-        Generate Grad-CAM heatmap for a given input tensor.
-        input_tensor: (1, C, H, W)
+        Generate heatmap for the given inputs.
         """
         self.model.eval()
         self.model.zero_grad()
         
-        # We need gradients to flow back to the target layer, so ensure input requires grad
-        if not input_tensor.requires_grad:
-            input_tensor.requires_grad_(True)
+        # Forward pass
+        kwargs = {'spatial': spatial_tensor}
+        if frequency_tensor is not None:
+            kwargs['frequency'] = frequency_tensor
+        if residual_tensor is not None:
+            kwargs['residual'] = residual_tensor
             
-        logits = self.model(spatial=input_tensor)
+        logits = self.model(**kwargs)
         
-        if logits.dim() > 1:
-            score = logits[:, 0]
-        else:
-            score = logits[0]
+        # Backward pass for the specific class (in binary, we just do backward on the logit)
+        score = logits.squeeze()
+        score.backward(retain_graph=True)
+        
+        # Compute weights
+        pooled_gradients = torch.mean(self.gradients, dim=[0, 2, 3])
+        
+        # Weight the channels
+        for i in range(self.activations.shape[1]):
+            self.activations[:, i, :, :] *= pooled_gradients[i]
             
-        score.backward()
+        # Average over channels
+        heatmap = torch.mean(self.activations, dim=1).squeeze()
         
-        activations = self.activations
-        gradients = self.gradients
+        # ReLU to keep only features that have a positive influence
+        heatmap = F.relu(heatmap)
         
-        # Global average pool of gradients
-        weights = torch.mean(gradients, dim=(2, 3), keepdim=True)
-        
-        # Weighted combination
-        cam = torch.sum(weights * activations, dim=1, keepdim=True)
-        cam = F.relu(cam)
-        
-        # Convert to numpy
-        cam = cam.squeeze().cpu().numpy()
-        
-        # Resize to input spatial dimensions
-        H, W = input_tensor.shape[2], input_tensor.shape[3]
-        cam = cv2.resize(cam, (W, H))
-        
-        # Normalize to [0, 1]
-        cam_min, cam_max = cam.min(), cam.max()
-        if cam_max - cam_min > 1e-7:
-            cam = (cam - cam_min) / (cam_max - cam_min)
-        else:
-            cam = np.zeros_like(cam)
+        # Normalize
+        heatmap = heatmap.cpu().numpy()
+        heatmap = heatmap - np.min(heatmap)
+        if np.max(heatmap) != 0:
+            heatmap = heatmap / np.max(heatmap)
             
-        return cam.astype(np.float32)
+        return heatmap
 
-    def remove_hooks(self):
-        """Removes registered hooks."""
-        if self.forward_hook:
+    def __del__(self):
+        if hasattr(self, 'forward_hook'):
             self.forward_hook.remove()
-        if self.backward_hook:
+        if hasattr(self, 'backward_hook'):
             self.backward_hook.remove()
