@@ -1,0 +1,18 @@
+{
+    "accuracy": 0.6867190519129203,
+    "precision": 0.5688259109311741,
+    "recall": 0.1124,
+    "f1_score": 0.18770875083500335,
+    "auc_roc": 0.6537747672430173,
+    "auc_pr": 0.46095782931451224,
+    "specificity": 0.9595287858635759,
+    "balanced_accuracy": 0.535964392931788,
+    "test_loss": 0.11353854826026799,
+    "best_internal_val_auc": 0.8357648858239193,
+    "epoch_of_best_auc": 10,
+    "training_duration_seconds": 2213.0885779857635,
+    "test_class_distribution": {
+        "Real": 5263,
+        "AI_Generated": 2500
+    }
+}

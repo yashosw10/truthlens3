@@ -69,6 +69,14 @@ class MultiDomainModel(nn.Module):
         Forward pass running enabled branches and fusion.
         Returns raw logits.
         """
+        # Auto-route single positional input if only 1 branch is active
+        if len(self.branches) == 1 and spatial is not None and frequency is None and residual is None:
+            active_branch_name = list(self.branches.keys())[0]
+            if active_branch_name == 'frequency':
+                frequency, spatial = spatial, None
+            elif active_branch_name == 'residual':
+                residual, spatial = spatial, None
+
         features_list = []
         
         if 'spatial' in self.branches and spatial is not None:

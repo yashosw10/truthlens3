@@ -1,0 +1,27 @@
+{
+    "Real Photography": {
+        "l1_spectral_distance": 0.0,
+        "l2_spectral_distance": 0.0,
+        "high_freq_excess_pct": 0.0
+    },
+    "Stable Diffusion 1.5": {
+        "l1_spectral_distance": 0.2036,
+        "l2_spectral_distance": 0.209,
+        "high_freq_excess_pct": 3.47
+    },
+    "Midjourney": {
+        "l1_spectral_distance": 0.0574,
+        "l2_spectral_distance": 0.0661,
+        "high_freq_excess_pct": 0.18
+    },
+    "BigGAN": {
+        "l1_spectral_distance": 1.2304,
+        "l2_spectral_distance": 1.4293,
+        "high_freq_excess_pct": -27.89
+    },
+    "GLIDE": {
+        "l1_spectral_distance": 1.1018,
+        "l2_spectral_distance": 1.3262,
+        "high_freq_excess_pct": -27.37
+    }
+}

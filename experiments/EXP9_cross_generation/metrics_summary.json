@@ -1,0 +1,326 @@
+{
+    "generational_tier_metrics": [
+        {
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.6825,
+            "Accuracy": 0.5317,
+            "Detection Recall": 0.0875,
+            "Mean AI Confidence": 0.1986
+        },
+        {
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.6765,
+            "Accuracy": 0.5467,
+            "Detection Recall": 0.1333,
+            "Mean AI Confidence": 0.2433
+        },
+        {
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.6556,
+            "Accuracy": 0.5346,
+            "Detection Recall": 0.1167,
+            "Mean AI Confidence": 0.2121
+        },
+        {
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.1621,
+            "Accuracy": 0.4792,
+            "Detection Recall": 0.0033,
+            "Mean AI Confidence": 0.1318
+        },
+        {
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.8626,
+            "Accuracy": 0.821,
+            "Detection Recall": 0.5887,
+            "Mean AI Confidence": 0.516
+        },
+        {
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.8498,
+            "Accuracy": 0.8135,
+            "Detection Recall": 0.5938,
+            "Mean AI Confidence": 0.5161
+        },
+        {
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.8721,
+            "Accuracy": 0.8095,
+            "Detection Recall": 0.595,
+            "Mean AI Confidence": 0.5514
+        },
+        {
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.6641,
+            "Accuracy": 0.678,
+            "Detection Recall": 0.2625,
+            "Mean AI Confidence": 0.3659
+        },
+        {
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.898,
+            "Accuracy": 0.809,
+            "Detection Recall": 0.5587,
+            "Mean AI Confidence": 0.509
+        },
+        {
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.8719,
+            "Accuracy": 0.791,
+            "Detection Recall": 0.5375,
+            "Mean AI Confidence": 0.4999
+        },
+        {
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.8725,
+            "Accuracy": 0.7895,
+            "Detection Recall": 0.545,
+            "Mean AI Confidence": 0.5114
+        },
+        {
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.7495,
+            "Accuracy": 0.6795,
+            "Detection Recall": 0.2662,
+            "Mean AI Confidence": 0.3971
+        }
+    ],
+    "generator_evolution_metrics": [
+        {
+            "Generator": "BigGAN",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.5768,
+            "Recall": 0.03,
+            "Mean Confidence": 0.1296
+        },
+        {
+            "Generator": "BigGAN",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.5809,
+            "Recall": 0.045,
+            "Mean Confidence": 0.1726
+        },
+        {
+            "Generator": "BigGAN",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.5709,
+            "Recall": 0.0675,
+            "Mean Confidence": 0.1566
+        },
+        {
+            "Generator": "BigGAN",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.0703,
+            "Recall": 0.0,
+            "Mean Confidence": 0.0912
+        },
+        {
+            "Generator": "GLIDE",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.7982,
+            "Recall": 0.1825,
+            "Mean Confidence": 0.2899
+        },
+        {
+            "Generator": "GLIDE",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.7627,
+            "Recall": 0.235,
+            "Mean Confidence": 0.3139
+        },
+        {
+            "Generator": "GLIDE",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.7395,
+            "Recall": 0.1775,
+            "Mean Confidence": 0.2742
+        },
+        {
+            "Generator": "GLIDE",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.1942,
+            "Recall": 0.005,
+            "Mean Confidence": 0.1462
+        },
+        {
+            "Generator": "ADM",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.6724,
+            "Recall": 0.05,
+            "Mean Confidence": 0.1764
+        },
+        {
+            "Generator": "ADM",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.6859,
+            "Recall": 0.12,
+            "Mean Confidence": 0.2434
+        },
+        {
+            "Generator": "ADM",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.6563,
+            "Recall": 0.105,
+            "Mean Confidence": 0.2055
+        },
+        {
+            "Generator": "ADM",
+            "Generational Tier": "Gen-1 (Early)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.2217,
+            "Recall": 0.005,
+            "Mean Confidence": 0.1578
+        },
+        {
+            "Generator": "SD15",
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.997,
+            "Recall": 0.99,
+            "Mean Confidence": 0.7761
+        },
+        {
+            "Generator": "SD15",
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.9934,
+            "Recall": 0.9675,
+            "Mean Confidence": 0.7456
+        },
+        {
+            "Generator": "SD15",
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.9925,
+            "Recall": 0.965,
+            "Mean Confidence": 0.7906
+        },
+        {
+            "Generator": "SD15",
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.8954,
+            "Recall": 0.485,
+            "Mean Confidence": 0.4881
+        },
+        {
+            "Generator": "VQDM",
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.7281,
+            "Recall": 0.1875,
+            "Mean Confidence": 0.256
+        },
+        {
+            "Generator": "VQDM",
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.7063,
+            "Recall": 0.22,
+            "Mean Confidence": 0.2867
+        },
+        {
+            "Generator": "VQDM",
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.7516,
+            "Recall": 0.225,
+            "Mean Confidence": 0.3121
+        },
+        {
+            "Generator": "VQDM",
+            "Generational Tier": "Gen-2 (Mainstream)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.4327,
+            "Recall": 0.04,
+            "Mean Confidence": 0.2437
+        },
+        {
+            "Generator": "Midjourney",
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.8077,
+            "Recall": 0.2175,
+            "Mean Confidence": 0.3103
+        },
+        {
+            "Generator": "Midjourney",
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.7661,
+            "Recall": 0.22,
+            "Mean Confidence": 0.3202
+        },
+        {
+            "Generator": "Midjourney",
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.7786,
+            "Recall": 0.2525,
+            "Mean Confidence": 0.3296
+        },
+        {
+            "Generator": "Midjourney",
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.6484,
+            "Recall": 0.12,
+            "Mean Confidence": 0.3385
+        },
+        {
+            "Generator": "Wukong",
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.9882,
+            "Recall": 0.9,
+            "Mean Confidence": 0.7077
+        },
+        {
+            "Generator": "Wukong",
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.9777,
+            "Recall": 0.855,
+            "Mean Confidence": 0.6796
+        },
+        {
+            "Generator": "Wukong",
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.9663,
+            "Recall": 0.8375,
+            "Mean Confidence": 0.6932
+        },
+        {
+            "Generator": "Wukong",
+            "Generational Tier": "Gen-3 (Advanced)",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.8506,
+            "Recall": 0.4125,
+            "Mean Confidence": 0.4556
+        }
+    ]
+}

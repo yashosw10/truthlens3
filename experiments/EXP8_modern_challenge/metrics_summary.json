@@ -1,0 +1,232 @@
+{
+    "overall_metrics": {
+        "MultiDomain (EXP-3)": {
+            "overall_auc": 0.7551,
+            "overall_accuracy": 0.6663,
+            "overall_specificity": 0.9747,
+            "overall_precision": 0.9339,
+            "overall_recall": 0.358
+        },
+        "Spatial RGB Only": {
+            "overall_auc": 0.7674,
+            "overall_accuracy": 0.6682,
+            "overall_specificity": 0.965,
+            "overall_precision": 0.9139,
+            "overall_recall": 0.3713
+        },
+        "Noise Residual Only": {
+            "overall_auc": 0.7393,
+            "overall_accuracy": 0.6532,
+            "overall_specificity": 0.954,
+            "overall_precision": 0.8845,
+            "overall_recall": 0.3523
+        },
+        "Frequency Only": {
+            "overall_auc": 0.5242,
+            "overall_accuracy": 0.5528,
+            "overall_specificity": 0.962,
+            "overall_precision": 0.7908,
+            "overall_recall": 0.1437
+        }
+    },
+    "per_generator_metrics": [
+        {
+            "Generator": "ADM",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.5972,
+            "Recall (Detection Rate)": 0.04,
+            "Mean AI Probability": 0.1575
+        },
+        {
+            "Generator": "ADM",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.6491,
+            "Recall (Detection Rate)": 0.097,
+            "Mean AI Probability": 0.2271
+        },
+        {
+            "Generator": "ADM",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.5731,
+            "Recall (Detection Rate)": 0.077,
+            "Mean AI Probability": 0.1787
+        },
+        {
+            "Generator": "ADM",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.2671,
+            "Recall (Detection Rate)": 0.004,
+            "Mean AI Probability": 0.1684
+        },
+        {
+            "Generator": "VQDM",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.6863,
+            "Recall (Detection Rate)": 0.157,
+            "Mean AI Probability": 0.2384
+        },
+        {
+            "Generator": "VQDM",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.6785,
+            "Recall (Detection Rate)": 0.18,
+            "Mean AI Probability": 0.268
+        },
+        {
+            "Generator": "VQDM",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.6955,
+            "Recall (Detection Rate)": 0.199,
+            "Mean AI Probability": 0.2841
+        },
+        {
+            "Generator": "VQDM",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.4479,
+            "Recall (Detection Rate)": 0.039,
+            "Mean AI Probability": 0.2426
+        },
+        {
+            "Generator": "Wukong",
+            "Model": "MultiDomain (EXP-3)",
+            "ROC-AUC": 0.9817,
+            "Recall (Detection Rate)": 0.877,
+            "Mean AI Probability": 0.6934
+        },
+        {
+            "Generator": "Wukong",
+            "Model": "Spatial RGB Only",
+            "ROC-AUC": 0.9747,
+            "Recall (Detection Rate)": 0.837,
+            "Mean AI Probability": 0.6696
+        },
+        {
+            "Generator": "Wukong",
+            "Model": "Noise Residual Only",
+            "ROC-AUC": 0.9494,
+            "Recall (Detection Rate)": 0.781,
+            "Mean AI Probability": 0.6559
+        },
+        {
+            "Generator": "Wukong",
+            "Model": "Frequency Only",
+            "ROC-AUC": 0.8575,
+            "Recall (Detection Rate)": 0.388,
+            "Mean AI Probability": 0.4542
+        }
+    ],
+    "three_tier_summary": [
+        {
+            "Model": "MultiDomain (EXP-3)",
+            "Class": "ADM",
+            "Likely Authentic (%)": 85.7,
+            "Inconclusive (%)": 13.5,
+            "Likely AI (%)": 0.8
+        },
+        {
+            "Model": "MultiDomain (EXP-3)",
+            "Class": "VQDM",
+            "Likely Authentic (%)": 72.6,
+            "Inconclusive (%)": 21.7,
+            "Likely AI (%)": 5.7
+        },
+        {
+            "Model": "MultiDomain (EXP-3)",
+            "Class": "Wukong",
+            "Likely Authentic (%)": 6.0,
+            "Inconclusive (%)": 23.7,
+            "Likely AI (%)": 70.3
+        },
+        {
+            "Model": "MultiDomain (EXP-3)",
+            "Class": "Real",
+            "Likely Authentic (%)": 91.5,
+            "Inconclusive (%)": 8.2,
+            "Likely AI (%)": 0.3
+        },
+        {
+            "Model": "Spatial RGB Only",
+            "Class": "ADM",
+            "Likely Authentic (%)": 75.8,
+            "Inconclusive (%)": 23.0,
+            "Likely AI (%)": 1.2
+        },
+        {
+            "Model": "Spatial RGB Only",
+            "Class": "VQDM",
+            "Likely Authentic (%)": 66.0,
+            "Inconclusive (%)": 28.6,
+            "Likely AI (%)": 5.4
+        },
+        {
+            "Model": "Spatial RGB Only",
+            "Class": "Wukong",
+            "Likely Authentic (%)": 5.7,
+            "Inconclusive (%)": 30.2,
+            "Likely AI (%)": 64.1
+        },
+        {
+            "Model": "Spatial RGB Only",
+            "Class": "Real",
+            "Likely Authentic (%)": 88.3,
+            "Inconclusive (%)": 11.3,
+            "Likely AI (%)": 0.4
+        },
+        {
+            "Model": "Noise Residual Only",
+            "Class": "ADM",
+            "Likely Authentic (%)": 83.1,
+            "Inconclusive (%)": 15.2,
+            "Likely AI (%)": 1.7
+        },
+        {
+            "Model": "Noise Residual Only",
+            "Class": "VQDM",
+            "Likely Authentic (%)": 63.9,
+            "Inconclusive (%)": 27.1,
+            "Likely AI (%)": 9.0
+        },
+        {
+            "Model": "Noise Residual Only",
+            "Class": "Wukong",
+            "Likely Authentic (%)": 12.2,
+            "Inconclusive (%)": 26.7,
+            "Likely AI (%)": 61.1
+        },
+        {
+            "Model": "Noise Residual Only",
+            "Class": "Real",
+            "Likely Authentic (%)": 88.7,
+            "Inconclusive (%)": 10.2,
+            "Likely AI (%)": 1.1
+        },
+        {
+            "Model": "Frequency Only",
+            "Class": "ADM",
+            "Likely Authentic (%)": 95.9,
+            "Inconclusive (%)": 4.0,
+            "Likely AI (%)": 0.1
+        },
+        {
+            "Model": "Frequency Only",
+            "Class": "VQDM",
+            "Likely Authentic (%)": 78.9,
+            "Inconclusive (%)": 21.1,
+            "Likely AI (%)": 0.0
+        },
+        {
+            "Model": "Frequency Only",
+            "Class": "Wukong",
+            "Likely Authentic (%)": 22.0,
+            "Inconclusive (%)": 73.5,
+            "Likely AI (%)": 4.5
+        },
+        {
+            "Model": "Frequency Only",
+            "Class": "Real",
+            "Likely Authentic (%)": 75.5,
+            "Inconclusive (%)": 24.4,
+            "Likely AI (%)": 0.0
+        }
+    ]
+}

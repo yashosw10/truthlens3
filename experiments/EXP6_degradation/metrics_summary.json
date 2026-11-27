@@ -1,0 +1,194 @@
+[
+    {
+        "Scenario": "Clean (Baseline)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.8172576097282919,
+        "Accuracy": 0.7463609429344326,
+        "Precision": 0.8172043010752689,
+        "Recall": 0.2736
+    },
+    {
+        "Scenario": "Clean (Baseline)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.7853254037621128,
+        "Accuracy": 0.7360556485894628,
+        "Precision": 0.7565415244596132,
+        "Recall": 0.266
+    },
+    {
+        "Scenario": "Clean (Baseline)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.8077059471784153,
+        "Accuracy": 0.7482931856241144,
+        "Precision": 0.7735470941883767,
+        "Recall": 0.3088
+    },
+    {
+        "Scenario": "Clean (Baseline)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.6560229146874406,
+        "Accuracy": 0.6864614195542961,
+        "Precision": 0.5654761904761905,
+        "Recall": 0.114
+    },
+    {
+        "Scenario": "JPEG Q=85 (Light Compression)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.7662615238457153,
+        "Accuracy": 0.7051397655545536,
+        "Precision": 0.7971830985915493,
+        "Recall": 0.1132
+    },
+    {
+        "Scenario": "JPEG Q=85 (Light Compression)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.7259435303059092,
+        "Accuracy": 0.6972819786165142,
+        "Precision": 0.7358490566037735,
+        "Recall": 0.0936
+    },
+    {
+        "Scenario": "JPEG Q=85 (Light Compression)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7398885806574197,
+        "Accuracy": 0.7011464639958779,
+        "Precision": 0.7694610778443114,
+        "Recall": 0.1028
+    },
+    {
+        "Scenario": "JPEG Q=85 (Light Compression)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.6567556906707201,
+        "Accuracy": 0.6904547211129718,
+        "Precision": 0.5956607495069034,
+        "Recall": 0.1208
+    },
+    {
+        "Scenario": "JPEG Q=65 (Social Media / WhatsApp)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.7338853125593767,
+        "Accuracy": 0.6921293314440293,
+        "Precision": 0.7835051546391752,
+        "Recall": 0.0608
+    },
+    {
+        "Scenario": "JPEG Q=65 (Social Media / WhatsApp)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.7066996769903096,
+        "Accuracy": 0.6908411696509081,
+        "Precision": 0.7427184466019418,
+        "Recall": 0.0612
+    },
+    {
+        "Scenario": "JPEG Q=65 (Social Media / WhatsApp)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7080675660269808,
+        "Accuracy": 0.6862037871956718,
+        "Precision": 0.7253521126760564,
+        "Recall": 0.0412
+    },
+    {
+        "Scenario": "JPEG Q=65 (Social Media / WhatsApp)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.6505320159604788,
+        "Accuracy": 0.6845291768646142,
+        "Precision": 0.5645569620253165,
+        "Recall": 0.0892
+    },
+    {
+        "Scenario": "JPEG Q=40 (Heavy Compression)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.7021940718221545,
+        "Accuracy": 0.6816952209197475,
+        "Precision": 0.6407766990291263,
+        "Recall": 0.0264
+    },
+    {
+        "Scenario": "JPEG Q=40 (Heavy Compression)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.6939697510925329,
+        "Accuracy": 0.6842715445059899,
+        "Precision": 0.6484848484848484,
+        "Recall": 0.0428
+    },
+    {
+        "Scenario": "JPEG Q=40 (Heavy Compression)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.6848646019380581,
+        "Accuracy": 0.6823393018163081,
+        "Precision": 0.7361111111111112,
+        "Recall": 0.0212
+    },
+    {
+        "Scenario": "JPEG Q=40 (Heavy Compression)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.612692304769143,
+        "Accuracy": 0.6849156254025506,
+        "Precision": 0.5767045454545454,
+        "Recall": 0.0812
+    },
+    {
+        "Scenario": "Gaussian Blur (5x5, sigma=1.5)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.718919893596808,
+        "Accuracy": 0.7047533170166173,
+        "Precision": 0.655688622754491,
+        "Recall": 0.1752
+    },
+    {
+        "Scenario": "Gaussian Blur (5x5, sigma=1.5)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.7039673950218507,
+        "Accuracy": 0.6988277727682597,
+        "Precision": 0.6472727272727272,
+        "Recall": 0.1424
+    },
+    {
+        "Scenario": "Gaussian Blur (5x5, sigma=1.5)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7113115333460004,
+        "Accuracy": 0.7100347803684143,
+        "Precision": 0.7362428842504743,
+        "Recall": 0.1552
+    },
+    {
+        "Scenario": "Gaussian Blur (5x5, sigma=1.5)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.463152232566977,
+        "Accuracy": 0.6659796470436686,
+        "Precision": 0.2342857142857143,
+        "Recall": 0.0164
+    },
+    {
+        "Scenario": "Downscale (50%) + Upscale",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.7333893216796503,
+        "Accuracy": 0.7024346257889991,
+        "Precision": 0.7092511013215859,
+        "Recall": 0.1288
+    },
+    {
+        "Scenario": "Downscale (50%) + Upscale",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.7315735512065362,
+        "Accuracy": 0.7135128172098416,
+        "Precision": 0.6578947368421053,
+        "Recall": 0.23
+    },
+    {
+        "Scenario": "Downscale (50%) + Upscale",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7203657229716891,
+        "Accuracy": 0.7050109493752416,
+        "Precision": 0.7243589743589743,
+        "Recall": 0.1356
+    },
+    {
+        "Scenario": "Downscale (50%) + Upscale",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.47407068212046366,
+        "Accuracy": 0.6778307355403839,
+        "Precision": 0.3333333333333333,
+        "Recall": 0.0004
+    }
+]

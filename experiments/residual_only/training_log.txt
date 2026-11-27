@@ -1,0 +1,50 @@
+2026-11-22 11:40:11,301 - INFO - Starting EXP-5 Ablation: RESIDUAL ONLY
+2026-11-22 11:40:12,305 - INFO - Using computation device: cuda
+2026-11-22 11:40:12,667 - INFO - Training across 12526 samples, validating across 2211 samples
+2026-11-22 11:44:14,483 - INFO - Epoch 1/10
+2026-11-22 11:44:14,484 - INFO - Train - Loss: 0.0441, Acc: 0.8527
+2026-11-22 11:44:14,484 - INFO - Val   - Loss: 0.0397, Acc: 0.8788, AUC: 0.8959
+2026-11-22 11:44:14,484 - INFO - New best AUC: 0.8959. Saving checkpoint.
+2026-11-22 11:48:18,801 - INFO - Epoch 2/10
+2026-11-22 11:48:18,801 - INFO - Train - Loss: 0.0308, Acc: 0.9060
+2026-11-22 11:48:18,801 - INFO - Val   - Loss: 0.0362, Acc: 0.8838, AUC: 0.9148
+2026-11-22 11:48:18,801 - INFO - New best AUC: 0.9148. Saving checkpoint.
+2026-11-22 11:52:32,278 - INFO - Epoch 3/10
+2026-11-22 11:52:32,278 - INFO - Train - Loss: 0.0246, Acc: 0.9234
+2026-11-22 11:52:32,279 - INFO - Val   - Loss: 0.0319, Acc: 0.9005, AUC: 0.9396
+2026-11-22 11:52:32,279 - INFO - New best AUC: 0.9396. Saving checkpoint.
+2026-11-22 11:56:31,225 - INFO - Epoch 4/10
+2026-11-22 11:56:31,225 - INFO - Train - Loss: 0.0210, Acc: 0.9376
+2026-11-22 11:56:31,225 - INFO - Val   - Loss: 0.0299, Acc: 0.9141, AUC: 0.9451
+2026-11-22 11:56:31,225 - INFO - New best AUC: 0.9451. Saving checkpoint.
+2026-11-22 12:00:19,389 - INFO - Epoch 5/10
+2026-11-22 12:00:19,389 - INFO - Train - Loss: 0.0173, Acc: 0.9513
+2026-11-22 12:00:19,389 - INFO - Val   - Loss: 0.0276, Acc: 0.9195, AUC: 0.9548
+2026-11-22 12:00:19,389 - INFO - New best AUC: 0.9548. Saving checkpoint.
+2026-11-22 12:04:07,482 - INFO - Epoch 6/10
+2026-11-22 12:04:07,482 - INFO - Train - Loss: 0.0157, Acc: 0.9557
+2026-11-22 12:04:07,483 - INFO - Val   - Loss: 0.0288, Acc: 0.9123, AUC: 0.9554
+2026-11-22 12:04:07,483 - INFO - New best AUC: 0.9554. Saving checkpoint.
+2026-11-22 12:07:56,408 - INFO - Epoch 7/10
+2026-11-22 12:07:56,408 - INFO - Train - Loss: 0.0141, Acc: 0.9590
+2026-11-22 12:07:56,408 - INFO - Val   - Loss: 0.0268, Acc: 0.9272, AUC: 0.9602
+2026-11-22 12:07:56,408 - INFO - New best AUC: 0.9602. Saving checkpoint.
+2026-11-22 12:11:49,735 - INFO - Epoch 8/10
+2026-11-22 12:11:49,735 - INFO - Train - Loss: 0.0128, Acc: 0.9641
+2026-11-22 12:11:49,735 - INFO - Val   - Loss: 0.0262, Acc: 0.9285, AUC: 0.9629
+2026-11-22 12:11:49,735 - INFO - New best AUC: 0.9629. Saving checkpoint.
+2026-11-22 12:15:42,609 - INFO - Epoch 9/10
+2026-11-22 12:15:42,609 - INFO - Train - Loss: 0.0118, Acc: 0.9668
+2026-11-22 12:15:42,609 - INFO - Val   - Loss: 0.0263, Acc: 0.9290, AUC: 0.9628
+2026-11-22 12:19:31,777 - INFO - Epoch 10/10
+2026-11-22 12:19:31,777 - INFO - Train - Loss: 0.0101, Acc: 0.9718
+2026-11-22 12:19:31,777 - INFO - Val   - Loss: 0.0253, Acc: 0.9303, AUC: 0.9656
+2026-11-22 12:19:31,778 - INFO - New best AUC: 0.9656. Saving checkpoint.
+2026-11-22 12:19:31,990 - INFO - Training completed in 39.32 minutes.
+2026-11-22 12:19:32,018 - INFO - Running Cross-Generator Evaluation on Unseen Midjourney (RESIDUAL ONLY)...
+2026-11-22 12:20:44,245 - INFO - Final Test ROC-AUC: 0.8077
+2026-11-22 12:20:44,245 - INFO - Final Test Accuracy: 0.7479
+2026-11-22 12:20:44,247 - INFO - Final Test Specificity: 0.9565
+2026-11-22 12:20:44,247 - INFO - Final Test Precision: 0.7712
+2026-11-22 12:20:44,247 - INFO - Final Test Recall: 0.3088
+2026-11-22 12:20:45,476 - INFO - EXP-5 Residual ablation completed successfully!

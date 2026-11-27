@@ -1,0 +1,194 @@
+[
+    {
+        "Attack Scenario": "Clean (Baseline)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.8135,
+        "Accuracy": 0.6095,
+        "Recall": 0.245,
+        "Precision": 0.9041
+    },
+    {
+        "Attack Scenario": "Clean (Baseline)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.77,
+        "Accuracy": 0.599,
+        "Recall": 0.241,
+        "Precision": 0.8486
+    },
+    {
+        "Attack Scenario": "Clean (Baseline)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7889,
+        "Accuracy": 0.604,
+        "Recall": 0.255,
+        "Precision": 0.8444
+    },
+    {
+        "Attack Scenario": "Clean (Baseline)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.6381,
+        "Accuracy": 0.5365,
+        "Recall": 0.119,
+        "Precision": 0.7212
+    },
+    {
+        "Attack Scenario": "Median Filter (3x3 Anti-Forensics)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.7775,
+        "Accuracy": 0.5465,
+        "Recall": 0.101,
+        "Precision": 0.9266
+    },
+    {
+        "Attack Scenario": "Median Filter (3x3 Anti-Forensics)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.7415,
+        "Accuracy": 0.5525,
+        "Recall": 0.122,
+        "Precision": 0.8777
+    },
+    {
+        "Attack Scenario": "Median Filter (3x3 Anti-Forensics)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7535,
+        "Accuracy": 0.548,
+        "Recall": 0.111,
+        "Precision": 0.881
+    },
+    {
+        "Attack Scenario": "Median Filter (3x3 Anti-Forensics)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.5947,
+        "Accuracy": 0.5125,
+        "Recall": 0.045,
+        "Precision": 0.6923
+    },
+    {
+        "Attack Scenario": "Gaussian Noise Injection (sigma=15)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.625,
+        "Accuracy": 0.518,
+        "Recall": 0.048,
+        "Precision": 0.8
+    },
+    {
+        "Attack Scenario": "Gaussian Noise Injection (sigma=15)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.6319,
+        "Accuracy": 0.521,
+        "Recall": 0.059,
+        "Precision": 0.7763
+    },
+    {
+        "Attack Scenario": "Gaussian Noise Injection (sigma=15)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.5783,
+        "Accuracy": 0.499,
+        "Recall": 0.04,
+        "Precision": 0.4878
+    },
+    {
+        "Attack Scenario": "Gaussian Noise Injection (sigma=15)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.6249,
+        "Accuracy": 0.537,
+        "Recall": 0.138,
+        "Precision": 0.6832
+    },
+    {
+        "Attack Scenario": "Contrast/Histogram Jitter (CLAHE)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.7535,
+        "Accuracy": 0.626,
+        "Recall": 0.334,
+        "Precision": 0.8029
+    },
+    {
+        "Attack Scenario": "Contrast/Histogram Jitter (CLAHE)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.7119,
+        "Accuracy": 0.6145,
+        "Recall": 0.321,
+        "Precision": 0.7772
+    },
+    {
+        "Attack Scenario": "Contrast/Histogram Jitter (CLAHE)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7698,
+        "Accuracy": 0.633,
+        "Recall": 0.345,
+        "Precision": 0.8137
+    },
+    {
+        "Attack Scenario": "Contrast/Histogram Jitter (CLAHE)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.6516,
+        "Accuracy": 0.5595,
+        "Recall": 0.196,
+        "Precision": 0.7179
+    },
+    {
+        "Attack Scenario": "Adversarial FGSM Attack (eps=4/255)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.7681,
+        "Accuracy": 0.693,
+        "Recall": 0.66,
+        "Precision": 0.7066
+    },
+    {
+        "Attack Scenario": "Adversarial FGSM Attack (eps=4/255)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.662,
+        "Accuracy": 0.5985,
+        "Recall": 0.436,
+        "Precision": 0.6459
+    },
+    {
+        "Attack Scenario": "Adversarial FGSM Attack (eps=4/255)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7889,
+        "Accuracy": 0.604,
+        "Recall": 0.255,
+        "Precision": 0.8444
+    },
+    {
+        "Attack Scenario": "Adversarial FGSM Attack (eps=4/255)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.6381,
+        "Accuracy": 0.5365,
+        "Recall": 0.119,
+        "Precision": 0.7212
+    },
+    {
+        "Attack Scenario": "Adversarial FGSM Attack (eps=8/255)",
+        "Model": "MultiDomain (EXP-3)",
+        "ROC-AUC": 0.7865,
+        "Accuracy": 0.7065,
+        "Recall": 0.67,
+        "Precision": 0.7228
+    },
+    {
+        "Attack Scenario": "Adversarial FGSM Attack (eps=8/255)",
+        "Model": "Spatial RGB Only",
+        "ROC-AUC": 0.6817,
+        "Accuracy": 0.604,
+        "Recall": 0.433,
+        "Precision": 0.6581
+    },
+    {
+        "Attack Scenario": "Adversarial FGSM Attack (eps=8/255)",
+        "Model": "Noise Residual Only",
+        "ROC-AUC": 0.7889,
+        "Accuracy": 0.604,
+        "Recall": 0.255,
+        "Precision": 0.8444
+    },
+    {
+        "Attack Scenario": "Adversarial FGSM Attack (eps=8/255)",
+        "Model": "Frequency Only",
+        "ROC-AUC": 0.6381,
+        "Accuracy": 0.5365,
+        "Recall": 0.119,
+        "Precision": 0.7212
+    }
+]
